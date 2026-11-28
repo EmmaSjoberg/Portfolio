@@ -16,9 +16,9 @@
     "closeMenu": "Close menu"
   },
   "home": {
-    "eyebrow": "INFORMATICS · SYSTEM DEVELOPMENT",
+    "eyebrow": "INFORMATICS · SYSTEMS DEVELOPMENT",
     "greeting": "Hi, I'm {{name}}",
-    "description": "I'm an Informatics student at Mid Sweden University, specializing in Systems Development. Through academic projects and my role as a teaching assistant, I've gained experience in software development, problem-solving and collaboration. I'm particularly interested in requirements analysis, digital product development and project coordination.",
+    "description": "I'm an Informatics student at Mid Sweden University, specializing in Systems Development. My strengths lie in understanding client and user needs, structuring problems and translating ideas into well-designed digital solutions. Through academic projects and my role as a teaching assistant, I've developed a combination of technical, analytical and communication skills.",
     "explore": "Explore my work",
     "aboutLink": "Get to know me",
     "availability": "Open to full-time and part-time opportunities",
@@ -33,19 +33,19 @@
       "technicalDescription": "Experience with web, desktop and Android development."
     },
     "interests": {
-      "heading": "What interests me",
-      "description": "I'm interested in more than the final product — I want to understand the people, decisions and processes behind it.",
+      "heading": "My strengths",
+      "description": "I combine technical understanding with a business-oriented approach, structured problem-solving and collaboration.",
       "product": {
-        "title": "Product thinking",
-        "description": "Understanding user needs and exploring how digital solutions can solve real problems."
+        "title": "Client needs & product development",
+        "description": "Understanding what clients actually need, identifying underlying problems and translating those needs into useful digital solutions."
       },
       "planning": {
-        "title": "Structure & planning",
-        "description": "Breaking down problems, organizing tasks and finding a clear path from idea to implementation."
+        "title": "Planning & prioritization",
+        "description": "Breaking down complex problems, structuring tasks and prioritizing work based on needs, value and available resources."
       },
       "collaboration": {
-        "title": "People & collaboration",
-        "description": "Working with others, sharing ideas and learning from different perspectives."
+        "title": "Coordination & communication",
+        "description": "Taking initiative, contributing to a clear distribution of tasks and supporting effective collaboration between people with different skills."
       }
     },
     "projects": {
@@ -71,12 +71,12 @@
     "eyebrow": "A LITTLE ABOUT ME",
     "title": "About",
     "titleAccent": "me.",
-    "greeting": "Hi, I'm {{name}}.",
-    "intro1": "I'm an Informatics student at Mid Sweden University, graduating in 2027. Alongside my studies, I work as a teaching assistant, guiding students in software development and assessing their coursework.",
-    "intro2": "My background combines technical development with experience in education and international service roles. I'm particularly interested in the intersection of technology, people and business.",
+    "greeting": "A little more about me.",
+    "intro1": "I have an analytical and structured approach to work and enjoy understanding the bigger picture behind a problem. To me, systems development is not just about implementing features, but also about understanding client needs, asking the right questions and identifying solutions that create value for both businesses and users.",
+    "intro2": "Through my studies and independent projects, I've gained experience across the development process, from needs analysis and design to implementation and testing. In projects, I enjoy taking initiative and contributing to planning, prioritization and task coordination. My background in education, team supervision and international service has made me comfortable communicating with different people, taking responsibility and adapting to new situations.",
     "connect": "Let's connect",
     "skillsHeading": "Skills & knowledge",
-    "skillsDescription": "A mix of technical skills and product-oriented competencies developed through studies and projects.",
+    "skillsDescription": "A combination of technical, analytical and communication skills developed through studies, projects and professional experience.",
     "skillGroups": {
       "product": "Product & project work",
       "programming": "Programming languages",
@@ -84,8 +84,12 @@
       "tools": "Databases & tools"
     },
     "skills": {
+      "clientNeeds": "Client needs analysis",
       "requirements": "Requirements analysis",
-      "coordination": "Project coordination",
+      "coordination": "Task coordination",
+      "planning": "Project planning",
+      "prioritization": "Feature prioritization",
+      "communication": "Stakeholder communication",
       "ux": "UX & prototyping",
       "testing": "Software testing",
       "collaboration": "Team collaboration"
@@ -110,15 +114,16 @@
         "description": "I always win at Yahtzee. And yes, I'm very humble about it."
       },
       "trueCrime": {
-       "title": "True crime enthusiast",
-       "description": "I watch enough true crime documentaries to consider myself an amateur detective."
-}
+        "title": "Amateur detective",
+        "description": "I've watched enough true crime documentaries to almost consider myself a detective."
+      }
+    }
   },
   "projects": {
     "eyebrow": "PORTFOLIO / SELECTED WORK",
     "title": "Selected",
     "titleAccent": "projects.",
-    "description": "I'm interested in how products take shape — from the problem we're solving to the technology and decisions behind the solution. These projects show both collaborative university work and independent development.",
+    "description": "My projects reflect my interest in the entire development process, from understanding client and user needs to planning, designing, developing and evaluating digital solutions.",
     "challenge": "Challenge",
     "approach": "Approach",
     "takeaway": "Key takeaway",
@@ -131,9 +136,9 @@
   "projectData": {
     "vehicle": {
       "category": "UNIVERSITY–INDUSTRY CASE STUDY",
-      "summary": "A monitoring dashboard for electronic devices installed in buses, developed with a real company and later extended independently.",
+      "summary": "A monitoring dashboard for electronic devices installed in buses, developed in collaboration with a company and later extended independently.",
       "problem": "Turning historical onboard-device telemetry into clearer insights for technical monitoring.",
-      "approach": "Stakeholder discussions, feature prioritization, team development and independent improvements.",
+      "approach": "Stakeholder discussions, needs analysis, feature prioritization, collaborative planning and development, followed by independent improvements.",
       "learning": "Understanding what a business actually needs, rather than simply focusing on what it asks for, is essential to developing a useful solution.",
       "note": "Case study with dashboard, device details and analytics screenshots."
     },
@@ -141,10 +146,9 @@
       "category": "PRODUCT CASE STUDY",
       "summary": "A mobile app that helps users develop more mindful screen-time habits through usage insights, mindfulness and guided breathing exercises (breathwork).",
       "problem": "Helping people understand their digital habits without turning progress into pressure.",
-      "approach": "Mobile flows, usage statistics, design iterations and a demo experience.",
-      "learning": "Balancing product goals, usability and technical constraints.",
+      "approach": "User-centered product development, needs analysis, feature prioritization, design iterations and development of a demo version.",
+      "learning": "Making informed product decisions while balancing user needs, product goals, usability and technical constraints.",
       "note": "Case study with app screenshots, statistics and feature demonstrations."
     }
   }
-}
 }

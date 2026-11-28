@@ -15,6 +15,10 @@
     "demo": "Demo data",
     "demoValue": "Synthetic data, not company production data"
   },
+  "confidentiality": {
+    "heading": "Source code & confidentiality",
+    "description": "The source code is not publicly available due to confidentiality considerations related to the original company collaboration. This case study presents the project's functionality, technical decisions and my individual contributions without disclosing confidential information."
+  },
   "screenshots": {
     "dashboard": {
       "first": {
@@ -83,7 +87,7 @@
           "description": "Other ideas raised in the meeting, such as disk growth and neighbour-device monitoring, were not all implemented in this version."
         }
       },
-      "p2": "This was an opportunity to connect business needs to technical features while recognizing constraints and prioritizing a feasible first delivery."
+      "p2": "An important part of the project was understanding the problems the company actually needed to solve, rather than simply focusing on the requested features. We needed to translate business needs into technical functionality and prioritize a feasible first delivery within the project's timeframe."
     },
     "application": {
       "eyebrow": "04 / THE APPLICATION",
@@ -110,9 +114,9 @@
     },
     "teamwork": {
       "eyebrow": "08 / TEAMWORK & MY CONTRIBUTIONS",
-      "title": "From a four-person project to independent ownership.",
+      "title": "From collaborative development to independent improvements.",
       "teamTitle": "University phase — team of four",
-      "p1": "We developed the initial monitoring application as part of a course project for a real company. We attended the joint stakeholder session, considered the company's monitoring challenges and prioritized a focused set of features. The team implemented the initial dashboard and monitoring functionality under the course deadline.",
+      "p1": "We developed the initial monitoring application as part of a course project for a real company. We attended the joint stakeholder session, considered the company's monitoring challenges and prioritized a focused set of features. The team implemented the initial dashboard and monitoring functionality within the course timeframe. I also took initiative in discussions about functionality and priorities, contributing to planning and task coordination within the team.",
       "independentTitle": "Independent phase — portfolio extension",
       "p2": "After the course, I continued the project on my own. I expanded the device details view, added reporting-status functionality, further developed analytics and visualizations, refined services and data access, introduced automated tests and prepared a standalone demonstration with synthetic data.",
       "p3": "CPU temperature, RAM and boot-counter monitoring were already part of the original group project; my later work extended and improved the existing system rather than introducing those areas from scratch."

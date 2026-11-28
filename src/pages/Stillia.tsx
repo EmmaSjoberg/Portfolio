@@ -9,6 +9,7 @@ import {
   Search,
   ClipboardList,
   FlaskConical,
+  LockKeyhole,
 } from 'lucide-react'
 import { Link } from 'react-router-dom'
 import { useTranslation } from 'react-i18next'
@@ -99,6 +100,20 @@ export default function Stillia() {
         </span>
       </div>
 
+      <aside
+        className="project-confidentiality"
+        aria-labelledby="stillia-confidentiality-heading"
+      >
+        <LockKeyhole size={20} aria-hidden="true" />
+
+        <div>
+          <h3 id="stillia-confidentiality-heading">
+            {t('stillia.confidentiality.heading')}
+          </h3>
+          <p>{t('stillia.confidentiality.description')}</p>
+        </div>
+      </aside>
+
       <ProjectSection
         eyebrow={t('stillia.sections.challenge.eyebrow')}
         title={t('stillia.sections.challenge.heading')}
@@ -116,7 +131,7 @@ export default function Stillia() {
         <p>{t('stillia.sections.research.p2')}</p>
 
         <div className="stillia-feature-grid stillia-survey-grid">
-          {surveyResults.map(result => (
+          {surveyResults.map((result) => (
             <article key={result} className="stillia-feature">
               <h3>{t(`stillia.survey.${result}.value`)}</h3>
               <strong>{t(`stillia.survey.${result}.label`)}</strong>
@@ -129,7 +144,7 @@ export default function Stillia() {
         <p>{t('stillia.sections.research.p3')}</p>
 
         <div className="stillia-feature-grid stillia-activities-grid">
-          {usageActivities.map(activity => (
+          {usageActivities.map((activity) => (
             <article key={activity.key} className="stillia-feature">
               <h3>{activity.count} / 40</h3>
               <p>{t(`stillia.activities.${activity.key}`)}</p>
@@ -215,7 +230,7 @@ export default function Stillia() {
         <h3>{t('stillia.requirements.decisionsHeading')}</h3>
 
         <div className="stillia-feature-grid stillia-decisions-grid">
-          {designDecisions.map(item => (
+          {designDecisions.map((item) => (
             <article key={item} className="stillia-feature">
               <span className="eyebrow">
                 {t('stillia.requirements.userNeed')}
@@ -298,7 +313,7 @@ export default function Stillia() {
         <p>{t('stillia.sections.application.p1')}</p>
 
         <div className="stillia-feature-grid">
-          {features.map(feature => (
+          {features.map((feature) => (
             <article key={feature.key} className="stillia-feature">
               <div className="stillia-feature-icon">
                 {feature.icon}
@@ -314,16 +329,16 @@ export default function Stillia() {
           <p>{t('stillia.sections.application.p2')}</p>
 
           <div className="stillia-screenshot-grid stillia-settings-grid">
-  {settingsImages.map((image, index) => (
-    <figure key={image}>
-      <img
-        src={`/images/Stillia/${image}`}
-        alt={`Stillia settings screen ${index + 1}`}
-        loading="lazy"
-      />
-    </figure>
-  ))}
-</div>
+            {settingsImages.map((image, index) => (
+              <figure key={image}>
+                <img
+                  src={`/images/Stillia/${image}`}
+                  alt={`Stillia settings screen ${index + 1}`}
+                  loading="lazy"
+                />
+              </figure>
+            ))}
+          </div>
         </div>
       </ProjectSection>
 
@@ -338,7 +353,7 @@ export default function Stillia() {
           <h3>{t('stillia.statistics.galleryHeading')}</h3>
 
           <div className="stillia-screenshot-grid stillia-statistics-grid">
-            {statisticsImages.map(image => (
+            {statisticsImages.map((image) => (
               <figure key={image.src}>
                 <img
                   src={`/images/Stillia/${image.src}`}
@@ -414,7 +429,6 @@ export default function Stillia() {
         <p>{t('stillia.sections.reflection.p3')}</p>
         <p>{t('stillia.sections.reflection.p4')}</p>
       </ProjectSection>
-
     </div>
   )
 }

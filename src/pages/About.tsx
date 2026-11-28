@@ -5,8 +5,12 @@ const skillGroups = [
   {
     key: 'product',
     skills: [
+      'clientNeeds',
       'requirements',
       'coordination',
+      'planning',
+      'prioritization',
+      'communication',
       'ux',
       'testing',
       'collaboration',
@@ -22,6 +26,7 @@ const skillGroups = [
       'TypeScript',
       'HTML',
       'CSS',
+      'Python',
     ],
   },
   {
@@ -64,7 +69,6 @@ export default function About() {
   return (
     <div className="container page-content about-page">
       <div className="page-intro">
-
         <h1>
           {t('about.title')} <em>{t('about.titleAccent')}</em>
         </h1>
@@ -76,10 +80,8 @@ export default function About() {
         </div>
 
         <div className="about-introduction-copy">
-  
           <p>{t('about.intro1')}</p>
           <p>{t('about.intro2')}</p>
-
         </div>
       </section>
 

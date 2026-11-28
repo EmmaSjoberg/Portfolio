@@ -83,7 +83,7 @@
           "description": "Alla idéer från mötet genomfördes inte i denna version, exempelvis analys av ökande diskanvändning och övervakning av närliggande enheter."
         }
       },
-      "p2": "Arbetet gav mig möjlighet att koppla verksamhetens behov till tekniska funktioner, samtidigt som vi behövde ta hänsyn till begränsningar och prioritera en genomförbar första leverans."
+      "p2": "En viktig del av arbetet var att förstå vilka problem företaget faktiskt behövde lösa, snarare än att enbart utgå från de funktioner som efterfrågades. Vi behövde koppla verksamhetens behov till tekniska funktioner och prioritera en genomförbar första leverans utifrån projektets tidsram."
     },
     "application": {
       "eyebrow": "04 / APPLIKATIONEN",
@@ -110,9 +110,9 @@
     },
     "teamwork": {
       "eyebrow": "08 / GRUPPARBETE OCH MINA BIDRAG",
-      "title": "Från ett grupprojekt med fyra studenter till självständigt ansvar.",
+      "title": "Från grupparbete till självständig vidareutveckling.",
       "teamTitle": "Universitetsfasen – fyra studenter",
-      "p1": "Vi utvecklade den första övervakningsapplikationen som ett kursprojekt för ett företag. Vi deltog i det gemensamma mötet med företagets representanter, diskuterade deras övervakningsutmaningar och prioriterade ett avgränsat antal funktioner. Gruppen implementerade den första dashboarden och övervakningsfunktionerna inom kursens tidsram.",
+      "p1": "Vi utvecklade den första övervakningsapplikationen som ett kursprojekt för ett företag. Vi deltog i det gemensamma mötet med företagets representanter, diskuterade deras övervakningsutmaningar och prioriterade ett avgränsat antal funktioner. Gruppen implementerade den första dashboarden och övervakningsfunktionerna inom kursens tidsram. Jag tog även initiativ i diskussioner kring funktionalitet och prioriteringar och bidrog till planering och samordning av arbetsuppgifter inom gruppen.",
       "independentTitle": "Den självständiga fasen – vidareutveckling för portfolio",
       "p2": "Efter kursen fortsatte jag att arbeta med projektet på egen hand. Jag byggde ut detaljvyn för enheterna, lade till funktionalitet för rapporteringsstatus, vidareutvecklade analyser och visualiseringar, förbättrade tjänster och dataåtkomst, införde automatiserade tester och förberedde en fristående demonstration med syntetiska data.",
       "p3": "Övervakning av CPU-temperatur, RAM och omstarter ingick redan i det ursprungliga grupprojektet. Mitt senare arbete handlade därför om att vidareutveckla och förbättra det befintliga systemet, inte att skapa dessa delar från grunden."
@@ -138,5 +138,9 @@
       "p3": "Möjliga framtida förbättringar är tröskelvärden anpassade efter hårdvarutyp, ytterligare analys av diskanvändning och närliggande enheter samt användbarhetsfeedback på den utbyggda dashboarden. Detta är tänkbara nästa steg, inte funktioner som redan är färdigutvecklade."
     }
   },
-  "explore": "Utforska fler projekt"
+  "explore": "Utforska fler projekt",
+  "confidentiality": {
+    "heading": "Källkod och sekretess",
+    "description": "Av sekretesskäl kopplade till det ursprungliga företagssamarbetet är källkoden inte offentligt tillgänglig. Projektbeskrivningen visar funktionalitet, tekniska beslut och mina individuella bidrag utan att röja konfidentiell information."
+  }
 }

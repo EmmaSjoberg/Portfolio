@@ -15,9 +15,13 @@
     "collaboration": "Collaboration",
     "collaborationValue": "Developed in collaboration with a startup company",
     "role": "My role",
-    "roleValue": "Sole developer · Research · UX · Requirements · Testing",
+    "roleValue": "Sole developer · Product development · User research · UX · Requirements · Testing",
     "technology": "Technology",
     "technologyValue": "Android / Kotlin / Jetpack Compose"
+  },
+  "confidentiality": {
+    "heading": "Source code & confidentiality",
+    "description": "The source code is not publicly available out of consideration for the original project collaboration. This case study presents the product's functionality, design decisions, development process and my individual contributions."
   },
   "sections": {
     "challenge": {
@@ -35,21 +39,21 @@
       "p3": "Social media and short-form videos were the activities most often associated with using a phone longer than intended.",
       "p4": "Open-ended responses provided additional perspectives. Participants emphasized simplicity, flexible reminders and the importance of avoiding interruptions during intentional or work-related phone use.",
       "p5": "Suggestions also included saving a preferred session duration and providing clearer information about usage patterns across applications and time periods.",
-      "p6": "These findings helped me identify opportunities for the product design. They represent initial preferences and stated interest, rather than evidence of long-term behavioural change."
+      "p6": "These findings provided a basis for identifying user needs, prioritizing features and making design decisions informed by more than my own assumptions. They represent initial preferences and stated interest, rather than evidence of long-term behavioral change."
     },
     "competitors": {
       "eyebrow": "COMPETITOR RESEARCH",
       "heading": "- Exploring what already exists.",
       "p1": "Before developing the solution, I examined existing approaches to digital wellbeing, screen-time management and mindfulness.",
       "p2": "My research included tools such as Android Digital Wellbeing, Apple Screen Time, Forest, One Sec and Opal, alongside mindfulness applications including Calm, Headspace and The Breathing App.",
-      "p3": "This comparison helped me shape the product direction: focusing on awareness and personal choice rather than making blocking or gamification the central interaction."
+      "p3": "This comparison helped me identify how Stillia could differentiate itself from existing products and establish a clear product direction: focusing on awareness and personal choice rather than making blocking or gamification the central interaction."
     },
     "requirements": {
       "eyebrow": "REQUIREMENTS & DESIGN",
       "heading": "- Turning research into product decisions.",
       "p1": "I created and managed a structured list of 58 numbered requirements. They covered the entire experience, including onboarding, session management, heartbeat-inspired signals, the pause feature, breathing exercises and daily screen-time goals.",
-      "p2": "I documented requirements with priorities and implementation statuses to support development planning and follow-up.",
-      "p3": "These examples illustrate how research findings and product requirements informed my design decisions. I continued refining some features after completing the university project."
+      "p2": "I documented requirements with priorities and implementation statuses to structure the development process, plan upcoming tasks and track project progress. Prioritization needed to account for user needs, product goals, technical constraints and the project's timeframe.",
+      "p3": "These examples illustrate how I translated research findings and identified user needs into concrete product requirements and design decisions. I continued refining some features after completing the university project."
     },
     "experience": {
       "eyebrow": "THE CORE EXPERIENCE",
@@ -59,7 +63,7 @@
       "p3": "When the selected session time ends, Stillia activates a pause sequence designed to shift attention away from the screen and toward the body.",
       "p4": "Rather than immediately blocking access, the experience introduces a gradual transition using animation and haptic feedback.",
       "p5": "The sequence begins with a pulsing animation accompanied by vibrations inspired by a heartbeat. The rhythm is based on a resting heart rate entered by the user.",
-      "p6": "Users can optionally begin a guided breathing exercise by holding their thumb against the centre of the animation.",
+      "p6": "Users can optionally begin a guided breathing exercise by holding their thumb against the center of the animation.",
       "p7": "The exercise includes four levels with repeated cycles of inhaling, holding, exhaling and holding again. The intervals increase from two to four, six and eight seconds across the levels.",
       "p8": "The entire breathing exercise takes almost eight minutes. The video shows a shortened version before moving to the final stage, where the screen gradually fades to black.",
       "p9": "The breathing interaction is optional and can be interrupted. The goal is to encourage a conscious pause rather than force the user to stop using their phone."
@@ -68,19 +72,19 @@
       "eyebrow": "THE APPLICATION",
       "heading": "- Designed around personal control.",
       "p1": "Stillia brings together session management, the pause feature, personal settings and screen-time statistics in an Android app.",
-      "p2": "Users can adjust preferences and configure how they interact with the application. Personal control was an important consideration throughout my design process."
+      "p2": "User autonomy was a central consideration in my product and design decisions. I deliberately chose not to include performance-based reward systems, instead prioritizing simplicity, flexibility and the ability for users to personalize their experience."
     },
     "statistics": {
       "eyebrow": "USAGE INSIGHTS",
       "heading": "- Making screen-time patterns easier to understand.",
       "p1": "In addition to individual sessions, Stillia provides an overview of screen-time habits. The home screen shows daily usage in relation to a personal goal and breaks down activity by category.",
-      "p2": "Weekly and monthly statistics allow users to explore usage over time, while session history provides a record of previous interactions."
+      "p2": "Weekly and monthly statistics allow users to explore usage over time, while session history provides a record of previous interactions. I chose to separate daily information from historical analytics to create a clearer information structure and avoid overwhelming the home screen."
     },
     "development": {
       "eyebrow": "DEVELOPMENT & TESTING",
       "heading": "- Iterating through implementation and evaluation.",
       "p1": "I developed the Android application using Kotlin and Jetpack Compose, with supporting backend functionality built using Java and Spring Boot.",
-      "p2": "Throughout the project, I worked with interface design, application logic, Android platform functionality and iterative testing.",
+      "p2": "Throughout the project, I worked with interface design, application logic, Android platform functionality and iterative testing. This required independent planning and ongoing prioritization between functionality, usability and technical improvements.",
       "p3": "I used planned functional tests, user evaluations and ad hoc testing to investigate how the application behaved in different situations.",
       "p4": "During ad hoc testing, I identified an issue where picture-in-picture video could continue playing during the pause sequence. The issue was documented as fixed in the original test log.",
       "p5": "Another recorded issue concerned permission information remaining visible after the required permission had been granted. This was still marked as open in the original test log.",
@@ -90,18 +94,18 @@
     "context": {
       "eyebrow": "PROJECT CONTEXT",
       "heading": "- From a university project to Stillia.",
-      "p1": "Stillia originated as an individual university B-level project in Informatics, carried out in collaboration with a startup company.",
-      "p2": "I was solely responsible for the project's user research, competitor analysis, requirements engineering, UX design, Android development and testing.",
-      "p3": "Following the university project, I continued developing and refining the application, including its visual identity, statistics, interface consistency and demo functionality.",
-      "p4": "This case study presents my work across the complete product development process, from initial research and planning to implementation, evaluation and iteration."
+      "p1": "Stillia originated as an individual university B-level project in Informatics, carried out in collaboration with a startup company. Although the initial project brief involved an application aimed at children, I developed an entirely new product concept for an adult audience, with its own functionality, design and user experience. No functionality from the children's version was retained.",
+      "p2": "I was solely responsible for the entire product development process, including project planning, user research, competitor analysis, requirements engineering, prioritization, UX design, Android development and testing.",
+      "p3": "Following the university project, I continued developing and refining the application independently. I prioritized improvements to its visual identity, usage statistics and interface consistency, and developed a dedicated demo mode.",
+      "p4": "This case study demonstrates my ability to translate an identified problem into an original product concept and a functioning application, from initial research and planning to implementation, evaluation and iteration."
     },
     "reflection": {
       "eyebrow": "REFLECTION",
       "heading": "- Building around the user, not just the technology.",
       "p1": "Stillia gave me the opportunity to take responsibility for an entire product development process, from understanding a problem and evaluating existing solutions to defining requirements, designing interactions, implementing functionality and testing the result.",
-      "p2": "One of the most interesting challenges was finding a balance between helpful feedback and respect for the user’s autonomy. A reminder needs to be noticeable to encourage awareness, but should not be so disruptive that it creates frustration.",
-      "p3": "Working independently also required me to prioritize features, make technical and design decisions and evaluate the results throughout development.",
-      "p4": "The project strengthened my interest in combining technical development with user experience, research, requirements engineering and thoughtful product decisions."
+      "p2": "One of the most interesting challenges was finding a balance between helpful feedback and respect for the user's autonomy. A reminder needs to be noticeable to encourage awareness, but should not be so disruptive that it creates frustration.",
+      "p3": "Working independently strengthened my ability to structure complex tasks, plan the development process, prioritize features and make independent product decisions. I needed to continuously balance user needs, product goals and technical constraints.",
+      "p4": "An important lesson was that product development is not always about adding more features. It is also about knowing what to leave out, simplifying user flows and making decisions that support the product's overall purpose. The project strengthened my interest in combining technical development with user understanding, requirements engineering and product development."
     }
   },
   "research": {
@@ -130,7 +134,7 @@
   "video": {
     "sessionAria": "Stillia session length demonstration",
     "sessionCaption": "Choosing a session length before using an app.",
-    "groundingAria": "Demonstration of Stillia’s pause feature",
+    "groundingAria": "Demonstration of Stillia's pause feature",
     "groundingCaption": "Demonstration of the pause feature.",
     "unsupported": "Your browser does not support video playback."
   },
@@ -200,7 +204,7 @@
     },
     "interface": {
       "title": "Customizable interface",
-      "text": "Subtle colour changes show how usage compares with a personal daily screen-time goal."
+      "text": "Subtle color changes show how usage compares with a personal daily screen-time goal."
     },
     "demo": {
       "title": "Demo mode",
@@ -227,12 +231,12 @@
       "description": "A structured backlog covering functional, technical and user-experience considerations."
     },
     "design": {
-      "title": "User-centred design",
+      "title": "User-centered design",
       "description": "An emphasis on clear interactions, low-stimulation feedback and personal control."
     },
     "android": {
       "title": "Android constraints",
-      "description": "Design and implementation decisions also needed to account for device permissions and platform behaviour."
+      "description": "Design and implementation decisions also needed to account for device permissions and platform behavior."
     }
   },
   "developmentCards": {

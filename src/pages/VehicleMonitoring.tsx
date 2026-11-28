@@ -1,4 +1,4 @@
-import { ArrowLeft } from 'lucide-react'
+import { ArrowLeft, LockKeyhole } from 'lucide-react'
 import { Link } from 'react-router-dom'
 import { useTranslation } from 'react-i18next'
 import ProjectSection from '../components/ProjectSection'
@@ -64,7 +64,7 @@ export default function VehicleMonitoring() {
       <div className="page-intro project-intro">
         <h1>
           {t('vehicle.titleFirst')}{' '}
-          {t('vehicle.titleAccent')}<em>.</em>
+          {t('vehicle.titleAccent').replace(/\.$/, '')}<em>.</em>
         </h1>
         <p>{t('vehicle.description')}</p>
       </div>
@@ -100,6 +100,20 @@ export default function VehicleMonitoring() {
       >
         <p>{section('overview', 'p1')}</p>
         <p>{section('overview', 'p2')}</p>
+
+        <aside
+          className="project-confidentiality"
+          aria-labelledby="vehicle-confidentiality-heading"
+        >
+          <LockKeyhole size={20} aria-hidden="true" />
+
+          <div>
+            <h3 id="vehicle-confidentiality-heading">
+              {t('vehicle.confidentiality.heading')}
+            </h3>
+            <p>{t('vehicle.confidentiality.description')}</p>
+          </div>
+        </aside>
       </ProjectSection>
 
       <ProjectSection
@@ -118,7 +132,7 @@ export default function VehicleMonitoring() {
         <p>{section('requirements', 'p1')}</p>
 
         <div className="vehicle-feature-grid">
-          {featureKeys.map(key => (
+          {featureKeys.map((key) => (
             <article key={key}>
               <h3>
                 {section('requirements', `features.${key}.title`)}
@@ -208,7 +222,6 @@ export default function VehicleMonitoring() {
         <p>{section('reflection', 'p2')}</p>
         <p>{section('reflection', 'p3')}</p>
       </ProjectSection>
-
     </div>
   )
 }
