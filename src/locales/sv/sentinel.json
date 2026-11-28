@@ -1,0 +1,83 @@
+{
+  "back": "Tillbaka till projekt",
+  "description": "En säkerhetsdashboard för att analysera autentiseringsloggar, identifiera potentiellt misstänkt aktivitet och stödja säkerhetsutredningar.",
+  "github": "Visa källkod på GitHub",
+  "alt": "Översikt över Sentinels säkerhetsdashboard",
+  "meta": [
+    "Projekttyp",
+    "Självständigt portfolioprojekt",
+    "Utveckling",
+    "Individuellt",
+    "Teknik",
+    "Python, SQLite, HTML, CSS, JavaScript",
+    "Data",
+    "Syntetiska autentiseringsloggar"
+  ],
+  "sections": [
+    [
+      "Projektöversikt",
+      "Från rådata till användbar säkerhetsinformation.",
+      "Sentinel är en lokalt körd webbapplikation som analyserar autentiseringsloggar och identifierar potentiellt misstänkta beteenden med hjälp av regelbaserad detektering.",
+      "Projektet utvecklades för att fördjupa mina kunskaper inom IT-säkerhet, Python och dataanalys, med fokus på hur teknisk information kan struktureras och presenteras för att underlätta säkerhetsrelaterade bedömningar."
+    ],
+    [
+      "Problemformulering",
+      "Att identifiera avvikelser i stora mängder data.",
+      "Autentiseringsloggar kan innehålla stora mängder information, vilket gör det svårt att manuellt identifiera avvikande beteenden och prioritera vilka händelser som behöver undersökas närmare.",
+      "Utgångspunkten för Sentinel var därför att skapa en lösning som automatiskt identifierar potentiellt misstänkt aktivitet och presenterar informationen på ett strukturerat och överskådligt sätt."
+    ],
+    [
+      "Krav och prioritering",
+      "En avgränsad lösning med fokus på analys och utredning.",
+      "Projektet fokuserar på sex huvudsakliga behov:",
+      "Realtidsövervakning, externa systemintegrationer och användarhantering avgränsades från projektet för att istället prioritera analyslogik, användbarhet och kvalitetssäkring."
+    ],
+    [
+      "Säkerhetsövervakning",
+      "En samlad överblick över autentiseringsaktivitet.",
+      "Dashboarden presenterar centrala nyckeltal, historisk autentiseringsaktivitet, aktiva säkerhetsvarningar och pågående utredningar.",
+      "Informationen visualiseras genom diagram, färgkodade allvarlighetsnivåer och sammanfattande statistik."
+    ],
+    [
+      "Regelbaserad detektering",
+      "Att identifiera potentiellt misstänkta beteenden.",
+      "Sentinel använder fem detekteringsregler: upprepade misslyckade inloggningar, password spraying, lyckade inloggningar efter upprepade misslyckanden, inloggningar under ovanliga tider och ovanligt hög inloggningsaktivitet. Detekteringslogiken använder bland annat sliding window-algoritmer för att analysera händelser inom definierade tidsintervall.",
+      "En genererad varning innebär inte automatiskt att ett säkerhetsangrepp har inträffat. Därför presenteras även möjliga förklaringar till falska positiva resultat."
+    ],
+    [
+      "Säkerhetsutredningar och spårbarhet",
+      "Från upptäckt till dokumenterad bedömning.",
+      "Användaren kan undersöka säkerhetsvarningar, granska relaterade autentiseringshändelser, ändra ärendestatus och dokumentera sina bedömningar. Förändringar registreras i en Audit Log för att skapa spårbarhet inom applikationen.",
+      "Applikationen stödjer även import och export av data samt återställning av demonstrationsmiljön."
+    ],
+    [
+      "Testning och kvalitetssäkring",
+      "Tillförlitlighet genom systematisk testning.",
+      "Projektet innehåller automatiserade enhets- och integrationstester som bland annat omfattar detekteringslogik, gränsvärden, datavalidering, databashantering och regelkonfiguration.",
+      "Applikationen har även genomgått manuell funktionstestning och kontroll av responsiv design."
+    ],
+    [
+      "Lärdomar",
+      "Teknisk detektering är bara en del av säkerhetsarbetet.",
+      "Projektet har gett mig en fördjupad förståelse för hur autentiseringsdata kan analyseras för att identifiera potentiellt avvikande beteenden.",
+      "En central insikt är vikten av att skilja mellan en tekniskt identifierad avvikelse och ett faktiskt säkerhetshot. Kontext, tydlig informationspresentation och möjligheten att undersöka bakomliggande händelser är viktiga för att kunna göra välgrundade bedömningar."
+    ]
+  ],
+  "requirements": [
+    "Identifiera potentiellt misstänkta autentiseringsmönster.",
+    "Visualisera och sammanställa säkerhetsrelaterad information.",
+    "Söka, filtrera och undersöka autentiseringshändelser.",
+    "Hantera säkerhetsärenden och dokumentera bedömningar.",
+    "Konfigurera detekteringsregler.",
+    "Säkerställa spårbarhet genom loggning av förändringar."
+  ],
+  "captions": [
+    "Översikt över autentiseringsaktivitet och säkerhetsvarningar.",
+    "Säkerhetsvarningar med filtrering och allvarlighetsnivåer.",
+    "Konfigurerbara detekteringsregler.",
+    "Hantering och dokumentation av säkerhetsärenden.",
+    "Sökning och filtrering av autentiseringshändelser.",
+    "Loggning av förändringar och aktiviteter inom applikationen.",
+    "Import, export och återställning av demonstrationsdata."
+  ]
+}

@@ -1,0 +1,83 @@
+{
+  "back": "Back to projects",
+  "description": "A security dashboard designed to analyze authentication logs, identify potentially suspicious activity and support security investigations.",
+  "github": "View source code on GitHub",
+  "alt": "Overview of the Sentinel security dashboard",
+  "meta": [
+    "Project type",
+    "Independent portfolio project",
+    "Development",
+    "Individual",
+    "Technologies",
+    "Python, SQLite, HTML, CSS, JavaScript",
+    "Data",
+    "Synthetic authentication logs"
+  ],
+  "sections": [
+    [
+      "Project Overview",
+      "From raw data to actionable security insights.",
+      "Sentinel is a locally hosted web application that analyzes authentication logs and identifies potentially suspicious behavior through rule-based detection.",
+      "The project was developed to deepen my knowledge of cybersecurity, Python and data analysis, with a focus on how technical information can be structured and presented to support security-related assessments."
+    ],
+    [
+      "Problem Definition",
+      "Identifying anomalies in large volumes of data.",
+      "Authentication logs can contain large amounts of information, making it difficult to manually identify unusual behavior and prioritize events that require further investigation.",
+      "The starting point for Sentinel was therefore to create a solution that automatically identifies potentially suspicious activity and presents the information in a structured and accessible way."
+    ],
+    [
+      "Requirements & Prioritization",
+      "A focused solution for analysis and investigation.",
+      "The project focuses on six primary needs:",
+      "Real-time monitoring, external system integrations and user management were excluded from the project scope to prioritize detection logic, usability and quality assurance."
+    ],
+    [
+      "Security Monitoring",
+      "A consolidated overview of authentication activity.",
+      "The dashboard presents key metrics, historical authentication activity, active security alerts and ongoing investigations.",
+      "Information is visualized through charts, color-coded severity levels and summary statistics."
+    ],
+    [
+      "Rule-Based Detection",
+      "Identifying potentially suspicious behavior.",
+      "Sentinel uses five detection rules: repeated failed logins, password spraying, successful login after failures, suspicious login hours and unusual login volume. The detection logic uses sliding window algorithms to analyze events within defined time intervals.",
+      "A generated alert does not automatically indicate that a security attack has occurred. Potential explanations for false positives are therefore also presented."
+    ],
+    [
+      "Security Investigations & Traceability",
+      "From detection to documented assessment.",
+      "Users can investigate security alerts, review related authentication events, update investigation statuses and document their assessments. Changes are recorded in an audit log to provide traceability within the application.",
+      "The application also supports data import and export, as well as resetting the demonstration environment."
+    ],
+    [
+      "Testing & Quality Assurance",
+      "Reliability through systematic testing.",
+      "The project includes automated unit and integration tests covering detection logic, boundary values, data validation, database operations and rule configuration.",
+      "The application has also undergone manual functional testing and responsive design checks."
+    ],
+    [
+      "Key Learnings",
+      "Technical detection is only one part of security operations.",
+      "The project has deepened my understanding of how authentication data can be analyzed to identify potentially unusual behavior.",
+      "A key insight is the importance of distinguishing between a technically detected anomaly and an actual security threat. Context, clear information presentation and the ability to investigate underlying events are essential for making well-informed assessments."
+    ]
+  ],
+  "requirements": [
+    "Identify potentially suspicious authentication patterns.",
+    "Visualize and summarize security-related information.",
+    "Search, filter and investigate authentication events.",
+    "Manage security investigations and document assessments.",
+    "Configure detection rules.",
+    "Ensure traceability by logging changes."
+  ],
+  "captions": [
+    "Overview of authentication activity and security alerts.",
+    "Security alerts with filtering and severity levels.",
+    "Configurable detection rules.",
+    "Management and documentation of security investigations.",
+    "Searching and filtering authentication events.",
+    "Logging changes and activities within the application.",
+    "Importing, exporting and resetting demonstration data."
+  ]
+}

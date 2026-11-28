@@ -147,6 +147,14 @@
       "approach": "Användarcentrerad produktutveckling, behovsanalys, prioritering av funktioner, designiterationer och utveckling av en demonstrationsversion.",
       "learning": "Att fatta genomtänkta produktbeslut och balansera användarnas behov, produktmål, användbarhet och tekniska begränsningar.",
       "note": "Projektbeskrivning med appbilder, statistik och demonstrationer av funktioner."
+    },
+    "sentinel": {
+      "category": "SJÄLVSTÄNDIGT PROJEKT",
+      "summary": "En säkerhetsdashboard för analys av autentiseringsloggar, regelbaserad detektering av misstänkt aktivitet och hantering av säkerhetsutredningar.",
+      "problem": "Att identifiera potentiellt misstänkta beteenden i stora mängder autentiseringsdata.",
+      "approach": "Problemformulering, kravhantering, prioritering, regelbaserad detektering, utveckling och systematisk testning.",
+      "learning": "Att skilja mellan tekniskt identifierade avvikelser och faktiska säkerhetshot samt förstå betydelsen av kontext och spårbarhet.",
+      "note": "Projektbeskrivning med dashboard, detekteringsregler och säkerhetsutredningar."
     }
   }
 }

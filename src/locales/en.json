@@ -149,6 +149,14 @@
       "approach": "User-centered product development, needs analysis, feature prioritization, design iterations and development of a demo version.",
       "learning": "Making informed product decisions while balancing user needs, product goals, usability and technical constraints.",
       "note": "Case study with app screenshots, statistics and feature demonstrations."
+    },
+    "sentinel": {
+      "category": "INDEPENDENT PROJECT",
+      "summary": "A security dashboard for authentication log analysis, rule-based detection of suspicious activity and security investigation management.",
+      "problem": "Identifying potentially suspicious behavior in large volumes of authentication data.",
+      "approach": "Problem definition, requirements analysis, prioritization, rule-based detection, development and systematic testing.",
+      "learning": "Distinguishing between technically detected anomalies and actual security threats, while understanding the importance of context and traceability.",
+      "note": "Case study with dashboard, detection rules and security investigation screenshots."
     }
   }
 }
