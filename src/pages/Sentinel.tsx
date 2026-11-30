@@ -16,7 +16,7 @@ const images = [
   "data-management",
 ];
 
-const sections = [0, 1, 2, 3, 4, 5, 6, 7];
+const sections = [0, 1, 2, 3, 4, 5, 8, 9, 6, 7];
 
 const galleries: Record<number, number[]> = {
   4: [1, 2],
@@ -69,10 +69,10 @@ export default function Sentinel() {
         ))}
       </div>
 
-      {sections.map((index) => (
+      {sections.map((index, position) => (
         <ProjectSection
           key={index}
-          eyebrow={`${String(index + 1).padStart(2, "0")} / ${section(index, 0)}`}
+          eyebrow={`${String(position + 1).padStart(2, "0")} / ${section(index, 0)}`}
           title={section(index, 1)}
         >
           <p>{section(index, 2)}</p>

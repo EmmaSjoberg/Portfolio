@@ -1,6 +1,6 @@
 {
   "back": "Back to projects",
-  "description": "A security dashboard designed to analyze authentication logs, identify potentially suspicious activity and support security investigations.",
+  "description": "A security dashboard designed to analyze authentication logs, identify potentially suspicious activity and support structured security investigations.",
   "github": "View source code on GitHub",
   "alt": "Overview of the Sentinel security dashboard",
   "meta": [
@@ -9,7 +9,7 @@
     "Development",
     "Individual",
     "Technologies",
-    "Python, SQLite, HTML, CSS, JavaScript",
+    "Python, SQLite, HTML, CSS, JavaScript, Docker, GitHub Actions",
     "Data",
     "Synthetic authentication logs"
   ],
@@ -18,7 +18,7 @@
       "Project Overview",
       "From raw data to actionable security insights.",
       "Sentinel is a locally hosted web application that analyzes authentication logs and identifies potentially suspicious behavior through rule-based detection.",
-      "The project was developed to deepen my knowledge of cybersecurity, Python and data analysis, with a focus on how technical information can be structured and presented to support security-related assessments."
+      "The project was developed to deepen my knowledge of cybersecurity, Python and data analysis. It has since evolved into a more structured and maintainable application, with an increased focus on software architecture, secure development and automated quality assurance."
     ],
     [
       "Problem Definition",
@@ -30,7 +30,7 @@
       "Requirements & Prioritization",
       "A focused solution for analysis and investigation.",
       "The project focuses on six primary needs:",
-      "Real-time monitoring, external system integrations and user management were excluded from the project scope to prioritize detection logic, usability and quality assurance."
+      "Real-time monitoring, external system integrations and user management were excluded from the project scope to prioritize detection logic, usability, secure development and quality assurance."
     ],
     [
       "Security Monitoring",
@@ -48,19 +48,31 @@
       "Security Investigations & Traceability",
       "From detection to documented assessment.",
       "Users can investigate security alerts, review related authentication events, update investigation statuses and document their assessments. Changes are recorded in an audit log to provide traceability within the application.",
-      "The application also supports data import and export, as well as resetting the demonstration environment."
+      "Individual investigations can be exported as PDF incident reports containing detection details, investigation notes, related authentication events and potential explanations for false positives. The application also supports data import, export and resetting the demonstration environment."
     ],
     [
       "Testing & Quality Assurance",
       "Reliability through systematic testing.",
-      "The project includes automated unit and integration tests covering detection logic, boundary values, data validation, database operations and rule configuration.",
-      "The application has also undergone manual functional testing and responsive design checks."
+      "The project includes automated unit and integration tests covering detection logic, boundary values, data validation, database operations, service behavior, HTTP endpoints and security-related scenarios.",
+      "GitHub Actions provides continuous integration by automatically running the test suite when changes are pushed to the main branch or submitted through pull requests. The application has also undergone manual functional testing and responsive design checks."
     ],
     [
       "Key Learnings",
-      "Technical detection is only one part of security operations.",
-      "The project has deepened my understanding of how authentication data can be analyzed to identify potentially unusual behavior.",
+      "Building software that is understandable, reliable and maintainable.",
+      "The project has deepened my understanding of cybersecurity, software architecture and how authentication data can be analyzed to identify potentially unusual behavior. Refactoring an existing application also highlighted the importance of separation of concerns, maintainability and testability.",
       "A key insight is the importance of distinguishing between a technically detected anomaly and an actual security threat. Context, clear information presentation and the ability to investigate underlying events are essential for making well-informed assessments."
+    ],
+    [
+      "Software Architecture",
+      "From a functional prototype to a maintainable application.",
+      "As part of the second development phase, the backend was refactored into separate repository and service layers, separating database operations, business logic, detection algorithms and input validation.",
+      "The frontend was reorganized into modular JavaScript components with separate responsibilities for state management, API communication, filtering and page rendering. Docker was also introduced to provide a consistent and reproducible environment for running the application."
+    ],
+    [
+      "Secure Software Development",
+      "Integrating security into the development process.",
+      "The application was strengthened through server-side input validation, parameterized database queries, safe rendering of user-provided content, request size limits and controlled error handling.",
+      "Additional measures include HTTP security headers, request origin validation, restrictions on accessible files and running the Docker container as a non-root user. These measures reduce common security risks within the local demonstration environment, although the application is not intended for production use."
     ]
   ],
   "requirements": [

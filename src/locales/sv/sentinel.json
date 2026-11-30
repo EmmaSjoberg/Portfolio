@@ -1,6 +1,6 @@
 {
   "back": "Tillbaka till projekt",
-  "description": "En säkerhetsdashboard för att analysera autentiseringsloggar, identifiera potentiellt misstänkt aktivitet och stödja säkerhetsutredningar.",
+  "description": "En säkerhetsdashboard för att analysera autentiseringsloggar, identifiera potentiellt misstänkt aktivitet och stödja strukturerade säkerhetsutredningar.",
   "github": "Visa källkod på GitHub",
   "alt": "Översikt över Sentinels säkerhetsdashboard",
   "meta": [
@@ -9,7 +9,7 @@
     "Utveckling",
     "Individuellt",
     "Teknik",
-    "Python, SQLite, HTML, CSS, JavaScript",
+    "Python, SQLite, HTML, CSS, JavaScript, Docker, GitHub Actions",
     "Data",
     "Syntetiska autentiseringsloggar"
   ],
@@ -18,7 +18,7 @@
       "Projektöversikt",
       "Från rådata till användbar säkerhetsinformation.",
       "Sentinel är en lokalt körd webbapplikation som analyserar autentiseringsloggar och identifierar potentiellt misstänkta beteenden med hjälp av regelbaserad detektering.",
-      "Projektet utvecklades för att fördjupa mina kunskaper inom IT-säkerhet, Python och dataanalys, med fokus på hur teknisk information kan struktureras och presenteras för att underlätta säkerhetsrelaterade bedömningar."
+      "Projektet utvecklades för att fördjupa mina kunskaper inom cybersäkerhet, Python och dataanalys. Det har sedan vidareutvecklats till en mer strukturerad och underhållbar applikation, med ökat fokus på mjukvaruarkitektur, säker systemutveckling och automatiserad kvalitetssäkring."
     ],
     [
       "Problemformulering",
@@ -30,7 +30,7 @@
       "Krav och prioritering",
       "En avgränsad lösning med fokus på analys och utredning.",
       "Projektet fokuserar på sex huvudsakliga behov:",
-      "Realtidsövervakning, externa systemintegrationer och användarhantering avgränsades från projektet för att istället prioritera analyslogik, användbarhet och kvalitetssäkring."
+      "Realtidsövervakning, externa systemintegrationer och användarhantering avgränsades från projektet för att istället prioritera detekteringslogik, användbarhet, säker systemutveckling och kvalitetssäkring."
     ],
     [
       "Säkerhetsövervakning",
@@ -48,19 +48,31 @@
       "Säkerhetsutredningar och spårbarhet",
       "Från upptäckt till dokumenterad bedömning.",
       "Användaren kan undersöka säkerhetsvarningar, granska relaterade autentiseringshändelser, ändra ärendestatus och dokumentera sina bedömningar. Förändringar registreras i en Audit Log för att skapa spårbarhet inom applikationen.",
-      "Applikationen stödjer även import och export av data samt återställning av demonstrationsmiljön."
+      "Enskilda säkerhetsärenden kan exporteras som incidentrapporter i PDF-format med information om detektering, utredningsanteckningar, relaterade autentiseringshändelser och möjliga förklaringar till falska positiva resultat. Applikationen stödjer även import och export av data samt återställning av demonstrationsmiljön."
     ],
     [
       "Testning och kvalitetssäkring",
       "Tillförlitlighet genom systematisk testning.",
-      "Projektet innehåller automatiserade enhets- och integrationstester som bland annat omfattar detekteringslogik, gränsvärden, datavalidering, databashantering och regelkonfiguration.",
-      "Applikationen har även genomgått manuell funktionstestning och kontroll av responsiv design."
+      "Projektet innehåller automatiserade enhets- och integrationstester som omfattar detekteringslogik, gränsvärden, datavalidering, databashantering, tjänstelogik, HTTP-endpoints och säkerhetsrelaterade scenarier.",
+      "GitHub Actions möjliggör kontinuerlig integration (CI) genom att automatiskt köra tester när ändringar pushas till huvudbranchen eller skickas in genom pull requests till huvudbranchen. Applikationen har även genomgått manuell funktionstestning och kontroll av responsiv design."
     ],
     [
       "Lärdomar",
-      "Teknisk detektering är bara en del av säkerhetsarbetet.",
-      "Projektet har gett mig en fördjupad förståelse för hur autentiseringsdata kan analyseras för att identifiera potentiellt avvikande beteenden.",
+      "Att utveckla begriplig, tillförlitlig och underhållbar mjukvara.",
+      "Projektet har gett mig en fördjupad förståelse för cybersäkerhet, mjukvaruarkitektur och hur autentiseringsdata kan analyseras för att identifiera potentiellt avvikande beteenden. Vidareutvecklingen av en befintlig applikation har även tydliggjort vikten av tydlig ansvarsfördelning i koden, underhållbarhet och testbarhet.",
       "En central insikt är vikten av att skilja mellan en tekniskt identifierad avvikelse och ett faktiskt säkerhetshot. Kontext, tydlig informationspresentation och möjligheten att undersöka bakomliggande händelser är viktiga för att kunna göra välgrundade bedömningar."
+    ],
+    [
+      "Mjukvaruarkitektur",
+      "Från fungerande prototyp till underhållbar applikation.",
+      "Under projektets andra utvecklingsfas omstrukturerades backend med separata repository- och servicelager för att skilja mellan databashantering, affärslogik, detekteringsalgoritmer och indatavalidering.",
+      "Frontend omstrukturerades till en modulär JavaScript-arkitektur med separata ansvarsområden för tillståndshantering, API-kommunikation, filtrering och rendering av sidor. Docker introducerades även för att skapa en enhetlig och reproducerbar körmiljö för applikationen."
+    ],
+    [
+      "Säker systemutveckling",
+      "Att integrera säkerhet i utvecklingsprocessen.",
+      "Applikationens säkerhet stärktes genom indatavalidering på serversidan, parametriserade databasfrågor, säker hantering av användargenererat innehåll, begränsningar av förfrågningars storlek och kontrollerad felhantering.",
+      "Ytterligare säkerhetsåtgärder omfattar HTTP-säkerhetsheaders, validering av förfrågningars ursprung, begränsning av vilka filer som kan nås samt körning av Docker-containern utan root-behörighet. Dessa åtgärder minskar vanliga säkerhetsrisker inom den lokala demonstrationsmiljön, även om applikationen inte är avsedd för produktionsbruk."
     ]
   ],
   "requirements": [

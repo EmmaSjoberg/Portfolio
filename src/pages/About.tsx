@@ -1,76 +1,86 @@
-import { useTranslation } from 'react-i18next'
-import { profile } from '../config'
+import { useTranslation } from "react-i18next";
+import { profile } from "../config";
 
 const skillGroups = [
   {
-    key: 'product',
+    key: "product",
     skills: [
-      'clientNeeds',
-      'requirements',
-      'coordination',
-      'planning',
-      'prioritization',
-      'communication',
-      'ux',
-      'testing',
-      'collaboration',
+      "clientNeeds",
+      "requirements",
+      "coordination",
+      "planning",
+      "prioritization",
+      "communication",
+      "ux",
+      "userResearch",
+      "testing",
+      "collaboration",
     ],
   },
   {
-    key: 'programming',
+    key: "programming",
     skills: [
-      'C#',
-      'Java',
-      'Kotlin',
-      'JavaScript',
-      'TypeScript',
-      'HTML',
-      'CSS',
-      'Python',
+      "C#",
+      "Java",
+      "Kotlin",
+      "JavaScript",
+      "TypeScript",
+      "HTML",
+      "CSS",
+      "Python",
     ],
   },
   {
-    key: 'frameworks',
+    key: "frameworks",
     skills: [
-      'ASP.NET Core',
-      '.NET',
-      'React',
-      'Android',
-      'WPF',
+      "ASP.NET Core",
+      ".NET",
+      "React",
+      "Android",
+      "Jetpack Compose",
+      "WPF",
+      "REST APIs",
+      "softwareArchitecture",
+      "cybersecurity",
+      "secureDevelopment",
     ],
   },
   {
-    key: 'tools',
+    key: "tools",
     skills: [
-      'MongoDB',
-      'PostgreSQL',
-      'MySQL',
-      'SQLite',
-      'Git',
-      'Figma',
-      'Visual Studio',
-      'VS Code',
-      'Android Studio',
+      "MongoDB",
+      "PostgreSQL",
+      "MySQL",
+      "SQLite",
+      "Git",
+      "GitHub",
+      "Docker",
+      "GitHub Actions",
+      "Postman",
+      "Figma",
+      "Visual Studio",
+      "VS Code",
+      "Android Studio",
     ],
   },
-]
+];
 
 const personalFacts = [
-  { number: '01', key: 'finland' },
-  { number: '02', key: 'travel' },
-  { number: '03', key: 'lists' },
-  { number: '04', key: 'yahtzee' },
-  { number: '05', key: 'trueCrime' },
-]
+  { number: "01", key: "finland" },
+  { number: "02", key: "travel" },
+  { number: "03", key: "lists" },
+  { number: "04", key: "yahtzee" },
+  { number: "05", key: "trueCrime" },
+];
 
 export default function About() {
-  const { t } = useTranslation()
+  const { t } = useTranslation();
 
   return (
     <div className="container page-content about-page">
       <div className="page-intro">
         <h1>
-          {t('about.title')} <em>{t('about.titleAccent')}</em>
+          {t("about.title")} <em>{t("about.titleAccent")}</em>
         </h1>
       </div>
 
@@ -80,8 +90,8 @@ export default function About() {
         </div>
 
         <div className="about-introduction-copy">
-          <p>{t('about.intro1')}</p>
-          <p>{t('about.intro2')}</p>
+          <p>{t("about.intro1")}</p>
+          <p>{t("about.intro2")}</p>
         </div>
       </section>
 
@@ -91,10 +101,8 @@ export default function About() {
       >
         <div className="section-heading">
           <div>
-            <h2 id="skills-heading">
-              {t('about.skillsHeading')}
-            </h2>
-            <p>{t('about.skillsDescription')}</p>
+            <h2 id="skills-heading">{t("about.skillsHeading")}</h2>
+            <p>{t("about.skillsDescription")}</p>
           </div>
         </div>
 
@@ -106,7 +114,7 @@ export default function About() {
               <div className="about-skill-tags">
                 {group.skills.map((skill) => (
                   <span key={skill}>
-                    {group.key === 'product'
+                    {group.key === "product"
                       ? t(`about.skills.${skill}`)
                       : skill}
                   </span>
@@ -123,19 +131,15 @@ export default function About() {
       >
         <div className="section-heading">
           <div>
-            <h2 id="personal-heading">
-              {t('about.factsHeading')}
-            </h2>
-            <p>{t('about.factsDescription')}</p>
+            <h2 id="personal-heading">{t("about.factsHeading")}</h2>
+            <p>{t("about.factsDescription")}</p>
           </div>
         </div>
 
         <div className="about-personal-grid">
           {personalFacts.map((fact) => (
             <article className="about-personal-card" key={fact.number}>
-              <span className="about-fact-number">
-                {fact.number}
-              </span>
+              <span className="about-fact-number">{fact.number}</span>
               <h3>{t(`about.facts.${fact.key}.title`)}</h3>
               <p>{t(`about.facts.${fact.key}.description`)}</p>
             </article>
@@ -143,5 +147,5 @@ export default function About() {
         </div>
       </section>
     </div>
-  )
+  );
 }

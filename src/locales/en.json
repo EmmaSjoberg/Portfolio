@@ -150,13 +150,14 @@
       "learning": "Making informed product decisions while balancing user needs, product goals, usability and technical constraints.",
       "note": "Case study with app screenshots, statistics and feature demonstrations."
     },
+
     "sentinel": {
       "category": "INDEPENDENT PROJECT",
-      "summary": "A security dashboard for authentication log analysis, rule-based detection of suspicious activity and security investigation management.",
+      "summary": "A security dashboard for authentication log analysis, rule-based threat detection, security investigations and incident reporting.",
       "problem": "Identifying potentially suspicious behavior in large volumes of authentication data.",
-      "approach": "Problem definition, requirements analysis, prioritization, rule-based detection, development and systematic testing.",
-      "learning": "Distinguishing between technically detected anomalies and actual security threats, while understanding the importance of context and traceability.",
-      "note": "Case study with dashboard, detection rules and security investigation screenshots."
+      "approach": "Requirements analysis, feature prioritization, rule-based detection, modular software architecture, secure development and automated testing.",
+      "learning": "Understanding the importance of context and traceability in security investigations, while building secure, testable and maintainable software.",
+      "note": "Case study covering security monitoring, software architecture, secure development and quality assurance."
     }
   }
 }
